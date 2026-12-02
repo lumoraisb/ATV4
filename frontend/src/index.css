@@ -1,0 +1,99 @@
+:root {
+  --max-width: 1200px;
+  --title-font: 'Fredoka', sans-serif;
+  --text-font: 'Nunito', sans-serif;
+
+  --background: #fff8f6;
+  --white: #ffffff;
+  --light-gray: #f7f0f2;
+  --border-color: #f0e2e7;
+  --text-color: #4a3a48;
+  --text-light: #8a7887;
+
+  --pink: #f08bb0;
+  --pink-light: #f8c4d7;
+  --pink-dark: #d9658f;
+  --red: #c8546a;
+  --red-light: #fbe1e5;
+
+  --shadow: 0 4px 16px rgba(214, 160, 180, 0.2);
+  --shadow-hover: 0 10px 28px rgba(150, 100, 125, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  font-family: var(--text-font);
+  color: var(--text-color);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-container {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 28px 24px 48px;
+}
+
+.pokedex-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.new-pokemon-btn {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 999px;
+  background: var(--pink);
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+}
+
+.new-pokemon-btn:hover {
+  background: var(--pink-dark);
+}
+
+.results-count {
+  margin-bottom: 14px;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.app-footer {
+  padding: 24px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 560px) {
+  .main-container {
+    padding: 20px 14px 40px;
+  }
+
+  .sort-select,
+  .new-pokemon-btn {
+    flex: 1;
+  }
+}

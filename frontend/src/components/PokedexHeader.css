@@ -1,0 +1,68 @@
+.app-header {
+  background: linear-gradient(90deg, #ffd9e6, #ffe9dc);
+}
+
+.app-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 22px 24px;
+}
+
+.app-header-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-header-title img {
+  width: 44px;
+  height: 44px;
+}
+
+.app-header-title h1 {
+  font-family: var(--title-font);
+  font-size: 2rem;
+}
+
+.app-header-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.tab-btn {
+  padding: 9px 20px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  font-weight: 700;
+  color: var(--text-light);
+  cursor: pointer;
+}
+
+.tab-btn:hover {
+  color: var(--pink-dark);
+}
+
+.tab-active,
+.tab-active:hover {
+  background: var(--pink);
+  color: #fff;
+}
+
+@media (max-width: 560px) {
+  .app-header-tabs {
+    width: 100%;
+  }
+
+  .tab-btn {
+    flex: 1;
+  }
+}

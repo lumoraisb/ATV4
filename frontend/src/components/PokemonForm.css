@@ -1,0 +1,117 @@
+.pokemon-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+}
+
+.pokemon-form h2 {
+  font-family: var(--title-font);
+  font-size: 1.7rem;
+}
+
+.pokemon-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.pokemon-form input {
+  padding: 10px 14px;
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  font-size: 1rem;
+  color: var(--text-color);
+}
+
+.pokemon-form input:focus {
+  outline: none;
+  border-color: var(--pink-light);
+}
+
+.pokemon-form input:disabled {
+  background: var(--light-gray);
+}
+
+.pokemon-form-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 14px;
+}
+
+.pokemon-form-label {
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.pokemon-form-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pokemon-form-type-btn {
+  padding: 6px 14px;
+  border: 2px solid;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.pokemon-form-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.pokemon-form-errors {
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--red-light);
+  font-weight: 700;
+  color: var(--red);
+}
+
+.pokemon-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.pokemon-form-actions button {
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pokemon-form-cancel-btn {
+  border: 2px solid var(--border-color);
+  background: transparent;
+  color: var(--text-light);
+}
+
+.pokemon-form-save-btn {
+  border: none;
+  background: var(--pink);
+  color: #fff;
+}
+
+.pokemon-form-save-btn:hover {
+  background: var(--pink-dark);
+}
+
+@media (max-width: 560px) {
+  .pokemon-form {
+    padding: 26px 18px;
+  }
+
+  .pokemon-form-row,
+  .pokemon-form-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}

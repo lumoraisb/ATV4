@@ -1,0 +1,61 @@
+@baseUrl = http://localhost:8080/api
+
+### Listar todos os Pokémon
+GET {{baseUrl}}/pokemons
+
+### Buscar por nome
+GET {{baseUrl}}/pokemons?search=char
+
+### Buscar por número
+GET {{baseUrl}}/pokemons?search=25
+
+### Filtrar por tipo
+GET {{baseUrl}}/pokemons?type=Fire
+
+### Nome + tipo
+GET {{baseUrl}}/pokemons?search=saur&type=Grass
+
+### Buscar por ID
+GET {{baseUrl}}/pokemons/6
+
+### Criar Pokémon
+POST {{baseUrl}}/pokemons
+Content-Type: application/json
+
+{
+  "name": "Pokemon Teste",
+  "hp": 70,
+  "attack": 55,
+  "defense": 65,
+  "specialAttack": 90,
+  "specialDefense": 85,
+  "speed": 60,
+  "types": ["Grass", "Psychic"]
+}
+
+### Atualizar Pokémon
+PUT {{baseUrl}}/pokemons/152
+Content-Type: application/json
+
+{
+  "name": "Pokemon Teste",
+  "hp": 80,
+  "attack": 60,
+  "defense": 70,
+  "specialAttack": 95,
+  "specialDefense": 90,
+  "speed": 65,
+  "types": ["Grass", "Psychic"]
+}
+
+### Excluir Pokémon
+DELETE {{baseUrl}}/pokemons/152
+
+### Listar tipos
+GET {{baseUrl}}/types
+
+### Listar treinadores com seus Pokémon
+GET {{baseUrl}}/trainers
+
+### Buscar treinador por ID
+GET {{baseUrl}}/trainers/1

@@ -1,0 +1,34 @@
+.status-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 48px 24px;
+  border-radius: 20px;
+  background: var(--white);
+  text-align: center;
+}
+
+.status-message h2 {
+  font-family: var(--title-font);
+  font-size: 1.3rem;
+}
+
+.status-message p {
+  color: var(--text-light);
+}
+
+.status-message-btn {
+  margin-top: 8px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 999px;
+  background: var(--pink);
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+}
+
+.status-message-btn:hover {
+  background: var(--pink-dark);
+}

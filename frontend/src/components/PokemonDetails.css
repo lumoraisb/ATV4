@@ -1,0 +1,110 @@
+.pokemon-details-message {
+  padding: 48px 24px;
+  text-align: center;
+  color: var(--text-light);
+}
+
+.pokemon-details-top {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 28px 32px;
+}
+
+.pokemon-details-number {
+  font-family: var(--title-font);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.pokemon-details-name {
+  margin: 4px 0 10px;
+  font-family: var(--title-font);
+  font-size: 2.2rem;
+}
+
+.pokemon-details-types {
+  display: flex;
+  gap: 8px;
+}
+
+.pokemon-details-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px 32px 0;
+}
+
+.pokemon-details-section h3 {
+  font-family: var(--title-font);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.pokemon-details-total {
+  text-align: right;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.pokemon-details-empty {
+  color: var(--text-light);
+}
+
+.pokemon-details-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 26px 32px 30px;
+}
+
+.pokemon-details-actions button {
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pokemon-details-edit-btn {
+  border: none;
+  background: var(--pink);
+  color: #fff;
+}
+
+.pokemon-details-edit-btn:hover {
+  background: var(--pink-dark);
+}
+
+.pokemon-details-delete-btn {
+  border: 2px solid var(--red-light);
+  background: transparent;
+  color: var(--red);
+}
+
+.pokemon-details-delete-btn:hover {
+  background: var(--red-light);
+}
+
+@media (max-width: 560px) {
+  .pokemon-details-top {
+    flex-direction: column;
+    text-align: center;
+    padding: 36px 20px 20px;
+  }
+
+  .pokemon-details-types {
+    justify-content: center;
+  }
+
+  .pokemon-details-section {
+    padding: 20px 20px 0;
+  }
+
+  .pokemon-details-actions {
+    padding: 24px 20px;
+  }
+
+  .pokemon-details-actions button {
+    flex: 1;
+  }
+}

@@ -1,0 +1,27 @@
+.type-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.type-filter-btn {
+  padding: 6px 14px;
+  border: 2px solid var(--border-color);
+  border-radius: 999px;
+  background: #fff;
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.type-filter-btn:hover {
+  opacity: 0.8;
+}
+
+.type-filter-all-active {
+  border-color: var(--text-color);
+  background: var(--text-color);
+  color: #fff;
+}

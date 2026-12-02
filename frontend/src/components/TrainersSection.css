@@ -1,0 +1,21 @@
+.trainers-title {
+  margin-bottom: 20px;
+  font-family: var(--title-font);
+  font-size: 1.7rem;
+}
+
+.trainers-empty {
+  color: var(--text-light);
+}
+
+.trainers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 480px) {
+  .trainers-grid {
+    grid-template-columns: 1fr;
+  }
+}

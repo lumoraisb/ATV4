@@ -1,0 +1,42 @@
+.trainer-card {
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.trainer-card h3 {
+  font-family: var(--title-font);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.trainer-card-badges {
+  margin-bottom: 14px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.trainer-card-team {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.trainer-card-pokemon {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px 4px 4px;
+  border: none;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.trainer-card-pokemon:hover {
+  opacity: 0.8;
+}
